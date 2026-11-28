@@ -1,2 +1,1 @@
-# Sodium-lite
-ghost client for minecraft bedrock
+soon
